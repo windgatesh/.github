@@ -4,7 +4,7 @@ Boreal stores SSH keys, passwords and host keys, so we take security reports ser
 
 ## Reporting a vulnerability
 
-Please **don't open a public issue**. Report it privately through [GitHub security advisories](https://github.com/northlighthq/boreal/security/advisories/new) instead.
+Please **don't open a public issue**. Report it privately through [GitHub security advisories](https://github.com/windgatesh/windgate/security/advisories/new) instead.
 
 Include what you can:
 
