@@ -1,4 +1,4 @@
-# Contributing to Boreal
+# Contributing to Windgate
 
 Thanks for helping out. Bug reports, ideas, docs fixes and code are all welcome.
 
