@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in Boreal doesn't work as it should.
+description: Something in Windgate doesn't work as it should.
 labels: [bug]
 body:
   - type: markdown
@@ -10,9 +10,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Boreal version
+      label: Windgate version
       description: Shown in Settings → About.
-      placeholder: 0.1.0
+      placeholder: 1.0.0
     validations:
       required: true
   - type: input
@@ -63,5 +63,5 @@ body:
     id: logs
     attributes:
       label: Crash log or server details
-      description: If Boreal crashed, attach the crash log from `%AppData%\Boreal`. For connection problems, the server's OS and SSH server (for example OpenSSH 9.6 on Ubuntu 24.04) are useful.
+      description: If Windgate crashed, attach the crash log from `%AppData%\Windgate`. For connection problems, the server's OS and SSH server (for example OpenSSH 9.6 on Ubuntu 24.04) are useful.
       render: text

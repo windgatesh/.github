@@ -1,16 +1,14 @@
-<img src="banner.png" alt="Northlight" />
+<img src="banner.png" alt="Windgate" />
 
 <p align="center">
-  <a href="https://github.com/windgatesh/windgate/releases"><b>Download boreal for Windows</b></a>
+  <a href="https://github.com/windgatesh/windgate/releases/latest"><b>Download Windgate</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/windgatesh/windgate/issues/new/choose">Report a bug</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/windgatesh/branding">Brand</a>
 </p>
 
 ### What we're building
 
-Northlight makes tools for people who run servers. The first one is Boreal, a fast, native SSH client and terminal for Windows: hosts, keys, tunnels, SFTP and snippets in one window. It's written in Go and drawn on the GPU, with a terminal built from scratch. Backups come next. No accounts, no telemetry, and everything you save stays encrypted on your machine.
+Windgate (formerly Boreal) is a fast, native SSH client and terminal for Windows: hosts, keys, tunnels, SFTP and snippets in one window. It's written in Go and drawn on the GPU, with a terminal built from scratch. No accounts, no telemetry, and everything you save stays encrypted on your machine.
 
 ### Repositories
 
@@ -26,12 +24,9 @@ Start processes in a pseudo terminal on Windows, Linux and macOS.
 <img src="go.svg" height="14" alt="Go" /> [`glyphs`](https://github.com/windgatesh/glyphs)\
 A glyph rasterizer with color emoji, font fallback and ligatures.
 
-<img src="globe.svg" height="16" alt="" /> [`landing`](https://github.com/windgatesh/landing)\
-The Northlight website.
-
-<img src="globe.svg" height="16" alt="" /> [`branding`](https://github.com/windgatesh/branding)\
-The Northlight logo, colors and type, and the boreal mascot.
+<img src="go.svg" height="14" alt="Go" /> [`tlpconv`](https://github.com/windgatesh/tlpconv)\
+Converts Bitvise profiles (`.tlp`) into OpenSSH config entries.
 
 ### Get involved
 
-boreal is in beta and grows with every release. Try it, [share an idea](https://github.com/windgatesh/windgate/issues/new/choose) or read the [contributing guide](https://github.com/windgatesh/.github/blob/main/CONTRIBUTING.md). Everything is MIT licensed.
+Windgate grows with every release. Try it, [share an idea](https://github.com/windgatesh/windgate/issues/new/choose) or read the [contributing guide](https://github.com/windgatesh/.github/blob/main/CONTRIBUTING.md). Everything is MIT licensed.

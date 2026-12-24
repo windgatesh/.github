@@ -1,6 +1,6 @@
 # Code of conduct
 
-Northlight is a small team. Be kind and help keep it a good place to be.
+Windgate is made by a small team. Be kind and help keep it a good place to be.
 
 ## What we expect
 
@@ -20,4 +20,4 @@ Northlight is a small team. Be kind and help keep it a good place to be.
 
 Maintainers can edit or remove comments, issues and pull requests that break these rules, and block people who keep breaking them. To report something sensitive, use a [private advisory](https://github.com/windgatesh/windgate/security/advisories/new) so only the maintainers see it.
 
-This applies to every repository in the Northlight organization and to any space where you represent the project.
+This applies to every repository in the Windgate organization and to any space where you represent the project.
