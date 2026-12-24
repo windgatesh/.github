@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Windgate" />
+<img src="banner.png" alt="Windgate, a native SSH client and terminal" />
 
 <p align="center">
   <a href="https://github.com/windgatesh/windgate/releases/latest"><b>Download Windgate</b></a>
