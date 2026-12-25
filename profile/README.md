@@ -8,7 +8,7 @@
 
 ### What we're building
 
-Windgate (formerly Boreal) is a fast, native SSH client and terminal for Windows: hosts, keys, tunnels, SFTP and snippets in one window. It's written in Go and drawn on the GPU, with a terminal built from scratch. No accounts, no telemetry, and everything you save stays encrypted on your machine.
+Windgate (formerly Boreal) is a native SSH client and terminal for Windows, macOS and Linux. Hosts, keys, tunnels, file transfers and snippets in one fast window, drawn on the GPU, with everything you save kept in an encrypted vault that only you can open. It's written in Go, with a terminal built from scratch and no telemetry.
 
 ### Repositories
 
